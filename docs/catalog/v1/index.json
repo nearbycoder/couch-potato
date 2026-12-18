@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:25:46Z",
+ "updated": "2026-12-18T09:26:19Z",
  "services": {
   "netflix": 600,
   "hulu": 600,
@@ -11,7 +11,7 @@
   "paramount": 600,
   "starz": 66,
   "amc": 217,
-  "crunchyroll": 102,
+  "crunchyroll": 103,
   "tubi": 77,
   "youtube": 600
  }
