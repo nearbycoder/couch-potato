@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-01T09:26:42Z",
+ "updated": "2027-01-02T09:25:01Z",
  "services": {
   "netflix": 600,
   "hulu": 600,
   "disney": 600,
   "hbo": 600,
-  "apple": 247,
+  "apple": 248,
   "prime": 600,
   "peacock": 600,
   "paramount": 600,
   "starz": 65,
   "amc": 217,
-  "crunchyroll": 103,
+  "crunchyroll": 101,
   "tubi": 77,
   "youtube": 600
  }
